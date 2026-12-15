@@ -1,0 +1,38 @@
+AI PROMPTS USED - Angeethi Restaurant Website
+Tool used: Claude (Anthropic)
+==================================================
+
+1. BRAND IDENTITY
+Prompt:
+"Act as a branding expert. Suggest a restaurant name, one-line tagline and a short brand personality for a charcoal grill restaurant in Karachi, Pakistan. The name should be easy to say and remember."
+Result used: Name "Angeethi" (a traditional coal stove), tagline "Cooked on live coals, served hot."
+
+2. SECTION HEADINGS AND BODY CONTENT
+Prompt:
+"Write a hero headline (max 8 words) and a two-line description for the website of Angeethi, a charcoal grill restaurant in Karachi. Then write a 60-word 'Our story' paragraph about a family restaurant opened in 2014 on Burns Road. Use simple, warm English."
+Result used: Hero headline, hero paragraph and the "Our story" section.
+
+3. MENU / PRODUCT DESCRIPTIONS
+Prompt:
+"Write 9 menu items for a Pakistani charcoal grill restaurant, split into Grill, Mains, and Sweets and drinks. For each give a name, a one-sentence description under 15 words, and a realistic price in PKR."
+Result used: All dish cards in the Menu section.
+
+4. CONTACT INFORMATION AND DETAILS
+Prompt:
+"Create sample contact details for a restaurant in Saddar, Karachi: address, opening hours and a placeholder phone number. Also write a friendly one-line intro for a table-booking form."
+Result used: "Visit us" section and the booking form intro.
+
+5. FORM ERROR MESSAGES
+Prompt:
+"Write short, clear validation error messages for a booking form with name, email and message fields. Tell the user how to fix the problem. No apologies."
+Result used: Error messages in script.js.
+
+6. DESIGN AND CODE
+Prompt:
+"Build a responsive single-page restaurant website using semantic HTML5, an external stylesheet, an internal style block, one inline style, and JavaScript for a menu filter and form validation. Use a deep green, marigold and rose colour palette."
+Result used: index.html, styles.css and script.js (reviewed and understood before submission).
+
+PROMPT ENGINEERING NOTES
+- Giving a role ("Act as a branding expert") improved the quality of the name ideas.
+- Adding limits (word counts, number of items) gave shorter, more usable text.
+- Naming the exact place (Karachi, Burns Road) made the content feel real instead of generic.
